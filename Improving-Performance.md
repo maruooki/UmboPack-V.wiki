@@ -15,3 +15,5 @@ Those mods would be:
 - Bobby Reforged
 
 - NotEnoughAnimations
+
+- WaveyCapes
